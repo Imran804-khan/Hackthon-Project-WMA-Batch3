@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h1>Welcome to My Page</h1>
+
+<script>
+    // wirte a function to get maximum number from an array by using for loop
+
+// [2,1,2,22,5,-1,4,9]
+
+function getMaxNumber(arr) {
+  let max = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > max) {
+      max = arr[i];
+    }
+  }
+  return max;
+}   
+console.log(getMaxNumber([2, 1, 2, 22, 5, -1, 4, 9]));
+
+
+function getMinNumber(arr) {
+  let min = arr[0]; 
+    for (let i = 1; i < arr.length; i++) {
+    if (arr[i] < min) {
+      min = arr[i];
+    }   
+    }
+    return min;
+}
+console.log(getMinNumber([2, 1, 2, 22, 5, -1, 4, 9])); 
+
+// find the 2nd maximum number from an array by using for loop
+
+function getSecondMaxNumber(arr) {
+  let max = -Infinity;
+  let secondMax = -Infinity;
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] > max) {
+      secondMax = max;
+      max = arr[i];
+    } else if (arr[i] > secondMax && arr[i] !== max) {
+      secondMax = arr[i];
+    }
+  }
+  return secondMax;
+}
+console.log(getSecondMaxNumber([2, 1, 2, 22, 5, -1, 4, 9]));
+
+
+// find the maximum and minimum [-1 , -2, -3, -1, -5, -22, -2]
+
+function getMaxMin(arr) {
+  let max = arr[0];
+  let min = arr[0];
+  for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > max) {
+      max = arr[i];
+    }
+    if (arr[i] < min) {
+      min = arr[i];
+    }
+  }
+  return { max, min };
+}
+console.log(getMaxMin([-1, -2, -3, -1, -5, -22, -2]));
+
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+:root{
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --muted: #6c757d;
+    --primary: #0d6efd;
+    --accent: #6f42c1;
+    --glass: rgba(255,255,255,0.6);
+}
+*{box-sizing:border-box}
+body{
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    background: linear-gradient(180deg, var(--bg) 0%, #ffffff 100%);
+    color: #222;
+    -webkit-font-smoothing:antialiased;
+}
+.navbar-brand{font-weight:700;letter-spacing:0.2px}
+.site-hero{
+    background: linear-gradient(90deg, rgba(13,110,253,0.1), rgba(111,66,193,0.06));
+    border-radius: .75rem;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+}
+.hero-title{font-weight:700}
+.product-card{
+    border: 0;
+    border-radius: .85rem;
+    transition: transform .28s ease, box-shadow .28s ease;
+    overflow: hidden;
+    background: linear-gradient(180deg, var(--card), #fbfbff);
+    height:100%;
+}
+.product-card:hover{transform:translateY(-6px);box-shadow:0 10px 30px rgba(16,24,40,0.08)}
+.product-image{height:180px;object-fit:contain;padding:18px;background:linear-gradient(180deg, rgba(0,0,0,0.02), rgba(0,0,0,0.01));}
+.card-body{padding:1rem}
+.price{font-weight:700;color:var(--primary)}
+.badge-rating{background:linear-gradient(90deg,#f6d365,#fda085);color:#000}
+.toast-container{z-index:1080}
+.filters-card{position:sticky;top:90px}
+.no-products{opacity:.9}
+.search-input{min-width:260px}
+
+.muted-small{color:var(--muted);font-size:.9rem}
+@media (max-width:767px){.filters-card{position:static;margin-bottom:1rem}}
